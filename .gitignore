@@ -1,1 +1,18 @@
 hello_world
+# macOS files
+.DS_Store
+
+# Compiled C programs
+add
+addi
+integereg
+multti
+printf
+printin
+printinteger
+sub
+
+# Practice source files
+Additioneg.c
+Printinteger0.c
+Printintegereg.c
